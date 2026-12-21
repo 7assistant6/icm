@@ -42,7 +42,7 @@ ulid = "3"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 # Project detection (git remote / worktree resolution)
-gix = { version = "0.88", default-features = false, features = ["revision", "sha1"] }
+gix = { version = "0.90", default-features = false, features = ["revision", "sha1"] }
 
 # CLI
 clap = { version = "4", features = ["derive"] }
